@@ -15,3 +15,5 @@ After initializing the module, you can install dependencies using go get:
 `go get github.com/schollz/progressbar/v3`
 
 `go get golang.org/x/exp/slog`
+
+
