@@ -11,5 +11,7 @@ Replace your_module_name with a name for your module. This command will create a
 After initializing the module, you can install dependencies using go get:
 
 `go get github.com/spf13/viper`
+
 `go get github.com/schollz/progressbar/v3`
+
 `go get golang.org/x/exp/slog`
